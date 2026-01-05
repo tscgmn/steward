@@ -15,17 +15,9 @@
         <nav class="nav">
             <a href="/" class="logo">Steward</a>
             <div class="nav-links">
-                <div class="nav-dropdown">
-                    <button class="nav-link dropdown-trigger">Reports <span class="dropdown-arrow">&#9662;</span></button>
-                    <div class="dropdown-menu">
-                        <a href="#personality">Personality Report</a>
-                        <a href="#relationships">Relationships Report</a>
-                        <a href="#vocation">Vocation Report</a>
-                        <a href="#wellness">Wellness Report</a>
-                    </div>
-                </div>
+                <a href="#report" class="nav-link">The Report</a>
+                <a href="#research" class="nav-link">The Research</a>
                 <a href="#how-it-works" class="nav-link">How It Works</a>
-                <a href="#science" class="nav-link">The Science</a>
                 <a href="#testimonials" class="nav-link">Stories</a>
                 <a href="#faq" class="nav-link">FAQ</a>
             </div>
@@ -45,15 +37,9 @@
     <div class="mobile-menu">
         <div class="mobile-menu-content">
             <div class="mobile-menu-section">
-                <h3>Reports</h3>
-                <a href="#personality">Personality Report</a>
-                <a href="#relationships">Relationships Report</a>
-                <a href="#vocation">Vocation Report</a>
-                <a href="#wellness">Wellness Report</a>
-            </div>
-            <div class="mobile-menu-section">
+                <a href="#report">The Report</a>
+                <a href="#research">The Research</a>
                 <a href="#how-it-works">How It Works</a>
-                <a href="#science">The Science</a>
                 <a href="#testimonials">Stories</a>
                 <a href="#faq">FAQ</a>
             </div>
@@ -106,6 +92,46 @@
         </div>
     </section>
 
+    <!-- Heritability Research Section -->
+    <section class="heritability" id="research">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Science Is Clear: You Are Written in Your DNA</h2>
+                <p>Modern research reveals that genetics plays a far greater role in who you are than psychology historically acknowledged.</p>
+            </div>
+
+            <div class="heritability-stats">
+                <div class="stat-card">
+                    <div class="stat-number">~50%</div>
+                    <div class="stat-label">Psychological Traits</div>
+                    <p>Personality, intelligence, and psychological tendencies are approximately 50% heritable</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">~60%</div>
+                    <div class="stat-label">Physiological Traits</div>
+                    <p>How your body functions, responds, and regulates itself</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">~70%</div>
+                    <div class="stat-label">Physical Traits</div>
+                    <p>Height, weight tendencies, and physical characteristics</p>
+                </div>
+            </div>
+
+            <div class="heritability-insight">
+                <p>
+                    Across hundreds of studied traits, roughly <strong>half of the differences between people</strong> are due
+                    to inherited DNA differences. This means your genes significantly shape your personality,
+                    cognitive style, emotional patterns, social tendencies, and so much more.
+                </p>
+                <p>
+                    This isn't determinism&mdash;it's self-knowledge. The other half is environment, choices, and experience.
+                    But you can't steward what you don't understand.
+                </p>
+            </div>
+        </div>
+    </section>
+
     <!-- Problem/Solution Section -->
     <section class="problem-solution">
         <div class="container">
@@ -132,118 +158,156 @@
         </div>
     </section>
 
-    <!-- Reports Section -->
-    <section class="reports" id="reports">
+    <!-- Life Areas Section -->
+    <section class="life-areas" id="report">
         <div class="container">
             <div class="section-header">
-                <h2>Comprehensive Genomic Reports</h2>
-                <p>Your DNA holds insights across every dimension of who you are.</p>
+                <h2>One Report. Every Dimension of You.</h2>
+                <p>Your comprehensive genomic portrait covers all the life areas that matter most.</p>
             </div>
 
-            <div class="reports-grid">
-                <div class="report-card" id="personality">
-                    <div class="report-icon">
+            <div class="life-areas-grid">
+                <div class="life-area-card" id="personality">
+                    <div class="life-area-icon">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
                             <circle cx="12" cy="8" r="4"/>
                             <path d="M4 20c0-4 4-6 8-6s8 2 8 6"/>
                         </svg>
                     </div>
-                    <h3>Personality Report</h3>
-                    <p>
-                        Discover your genetically-influenced personality traits, cognitive style,
-                        emotional tendencies, and behavioral patterns. Understand why you think,
-                        feel, and act the way you do.
-                    </p>
-                    <ul class="report-features">
-                        <li>Cognitive processing style</li>
-                        <li>Stress response patterns</li>
-                        <li>Social orientation</li>
-                        <li>Decision-making tendencies</li>
-                        <li>Environmental sensitivity</li>
-                    </ul>
-                    <div class="report-actions">
-                        <a href="#" class="btn btn-secondary">View Sample</a>
-                        <a href="#get-started" class="btn btn-primary">Get Report</a>
-                    </div>
+                    <h3>Personality & Temperament</h3>
+                    <p>Your cognitive style, emotional patterns, stress responses, and behavioral tendencies.</p>
                 </div>
 
-                <div class="report-card" id="relationships">
-                    <div class="report-icon">
+                <div class="life-area-card" id="relationships">
+                    <div class="life-area-icon">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
                             <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
                         </svg>
                     </div>
-                    <h3>Relationships Report</h3>
-                    <p>
-                        Understand your attachment style, communication needs, and relationship
-                        patterns encoded in your genes. Build deeper connections by knowing
-                        what you truly need from others.
-                    </p>
-                    <ul class="report-features">
-                        <li>Attachment tendencies</li>
-                        <li>Communication style</li>
-                        <li>Intimacy preferences</li>
-                        <li>Conflict resolution patterns</li>
-                        <li>Social bonding depth</li>
-                    </ul>
-                    <div class="report-actions">
-                        <a href="#" class="btn btn-secondary">View Sample</a>
-                        <a href="#get-started" class="btn btn-primary">Get Report</a>
-                    </div>
+                    <h3>Relationships & Attachment</h3>
+                    <p>Your attachment style, communication needs, intimacy preferences, and social bonding patterns.</p>
                 </div>
 
-                <div class="report-card" id="vocation">
-                    <div class="report-icon">
+                <div class="life-area-card" id="vocation">
+                    <div class="life-area-icon">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
                             <path d="M12 2L2 7l10 5 10-5-10-5z"/>
                             <path d="M2 17l10 5 10-5"/>
                             <path d="M2 12l10 5 10-5"/>
                         </svg>
                     </div>
-                    <h3>Vocation Report</h3>
-                    <p>
-                        Discover your optimal work style, motivational drivers, and professional
-                        strengths. Align your career with your genetic design rather than
-                        societal expectations.
-                    </p>
-                    <ul class="report-features">
-                        <li>Optimal work environment</li>
-                        <li>Motivational drivers</li>
-                        <li>Creative vs. analytical orientation</li>
-                        <li>Leadership style</li>
-                        <li>Purpose vs. profit orientation</li>
-                    </ul>
-                    <div class="report-actions">
-                        <a href="#" class="btn btn-secondary">View Sample</a>
-                        <a href="#get-started" class="btn btn-primary">Get Report</a>
-                    </div>
+                    <h3>Vocation & Work Style</h3>
+                    <p>Your optimal work environment, motivational drivers, leadership tendencies, and career alignment.</p>
                 </div>
 
-                <div class="report-card" id="wellness">
-                    <div class="report-icon">
+                <div class="life-area-card" id="wellness">
+                    <div class="life-area-icon">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                            <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/>
-                            <path d="M12 6v6l4 2"/>
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
                         </svg>
                     </div>
-                    <h3>Wellness Report</h3>
-                    <p>
-                        Understand your body's unique needs for nutrition, exercise, sleep,
-                        and stress management. Stop following generic advice and start
-                        honoring your design.
-                    </p>
-                    <ul class="report-features">
-                        <li>Metabolic tendencies</li>
-                        <li>Exercise response type</li>
-                        <li>Sleep architecture</li>
-                        <li>Longevity markers</li>
-                        <li>Nutritional sensitivities</li>
-                    </ul>
-                    <div class="report-actions">
-                        <a href="#" class="btn btn-secondary">View Sample</a>
-                        <a href="#get-started" class="btn btn-primary">Get Report</a>
-                    </div>
+                    <h3>Wellness & Body</h3>
+                    <p>Your metabolic tendencies, exercise response, sleep needs, longevity markers, and nutritional sensitivities.</p>
                 </div>
+
+                <div class="life-area-card" id="cognition">
+                    <div class="life-area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2a9 9 0 0 1 9 9c0 3.1-1.6 5.8-4 7.4V21a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1v-2.6C4.6 16.8 3 14.1 3 11a9 9 0 0 1 9-9z"/>
+                            <path d="M9 22h6"/>
+                        </svg>
+                    </div>
+                    <h3>Learning & Cognition</h3>
+                    <p>Your learning style, memory strengths, focus patterns, and optimal conditions for deep thinking.</p>
+                </div>
+
+                <div class="life-area-card" id="mental-health">
+                    <div class="life-area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                            <line x1="9" y1="9" x2="9.01" y2="9"/>
+                            <line x1="15" y1="9" x2="15.01" y2="9"/>
+                        </svg>
+                    </div>
+                    <h3>Emotional Resilience</h3>
+                    <p>Your stress tolerance, anxiety tendencies, mood patterns, and psychological risk factors to be aware of.</p>
+                </div>
+
+                <div class="life-area-card" id="motivation">
+                    <div class="life-area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                        </svg>
+                    </div>
+                    <h3>Motivation & Drive</h3>
+                    <p>What truly motivates you, your reward sensitivity, risk tolerance, and purpose vs. profit orientation.</p>
+                </div>
+
+                <div class="life-area-card" id="social">
+                    <div class="life-area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3>Social & Community</h3>
+                    <p>Your introversion/extroversion spectrum, social energy, group dynamics, and community needs.</p>
+                </div>
+
+                <div class="life-area-card" id="creativity">
+                    <div class="life-area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                            <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                            <path d="M2 2l7.586 7.586"/>
+                            <circle cx="11" cy="11" r="2"/>
+                        </svg>
+                    </div>
+                    <h3>Creativity & Expression</h3>
+                    <p>Your creative orientation, artistic tendencies, openness to experience, and imaginative capacity.</p>
+                </div>
+
+                <div class="life-area-card" id="risk">
+                    <div class="life-area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+                            <line x1="12" y1="9" x2="12" y2="13"/>
+                            <line x1="12" y1="17" x2="12.01" y2="17"/>
+                        </svg>
+                    </div>
+                    <h3>Risk Awareness</h3>
+                    <p>Genetic tendencies toward addiction, psychological vulnerabilities, and areas requiring extra vigilance.</p>
+                </div>
+
+                <div class="life-area-card" id="parenting">
+                    <div class="life-area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                    </div>
+                    <h3>Parenting Insights</h3>
+                    <p>How your genetic tendencies affect parenting style, patience, and what your children may inherit.</p>
+                </div>
+
+                <div class="life-area-card" id="spirituality">
+                    <div class="life-area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 2v20"/>
+                            <path d="M2 12h20"/>
+                        </svg>
+                    </div>
+                    <h3>Spiritual Sensitivity</h3>
+                    <p>Your openness to transcendence, contemplative tendencies, and capacity for spiritual experience.</p>
+                </div>
+            </div>
+
+            <div class="report-cta">
+                <a href="#get-started" class="btn btn-primary btn-lg">Get Your Complete Report</a>
             </div>
         </div>
     </section>
@@ -486,59 +550,44 @@
                 <p>Invest in the most important knowledge you'll ever gain: yourself.</p>
             </div>
 
-            <div class="pricing-grid">
-                <div class="pricing-card">
-                    <div class="pricing-header">
-                        <h3>Single Report</h3>
-                        <div class="price">
-                            <span class="price-amount">$149</span>
-                        </div>
-                    </div>
-                    <p class="pricing-description">Deep dive into one dimension of your genetic self.</p>
-                    <ul class="pricing-features">
-                        <li>Choose: Personality, Relationships, Vocation, or Wellness</li>
-                        <li>50+ page comprehensive report</li>
-                        <li>Actionable insights and recommendations</li>
-                        <li>Upload existing DNA data or order kit</li>
-                    </ul>
-                    <a href="#" class="btn btn-secondary btn-block">Get Single Report</a>
-                </div>
-
+            <div class="pricing-grid pricing-grid-2">
                 <div class="pricing-card featured">
-                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-badge">Complete Report</div>
                     <div class="pricing-header">
-                        <h3>Complete Portrait</h3>
+                        <h3>Individual Portrait</h3>
                         <div class="price">
-                            <span class="price-amount">$399</span>
+                            <span class="price-amount">$249</span>
                         </div>
                     </div>
                     <p class="pricing-description">The full picture of who you were created to be.</p>
                     <ul class="pricing-features">
-                        <li>All four reports: Personality, Relationships, Vocation, Wellness</li>
-                        <li>200+ pages of insights</li>
-                        <li>Integrated analysis across all dimensions</li>
-                        <li>1-hour consultation with a guide</li>
-                        <li>Priority processing</li>
+                        <li>All 12 life areas in one comprehensive report</li>
+                        <li>Personality, relationships, vocation, wellness & more</li>
+                        <li>100+ pages of personalized insights</li>
+                        <li>Actionable recommendations for each area</li>
+                        <li>Upload existing DNA data or order kit</li>
+                        <li>Lifetime access to your report</li>
                     </ul>
-                    <a href="#" class="btn btn-primary btn-block">Get Complete Portrait</a>
+                    <a href="#" class="btn btn-primary btn-block">Get Your Report</a>
                 </div>
 
                 <div class="pricing-card">
                     <div class="pricing-header">
                         <h3>Couples Discovery</h3>
                         <div class="price">
-                            <span class="price-amount">$699</span>
+                            <span class="price-amount">$399</span>
                         </div>
                     </div>
                     <p class="pricing-description">Understand yourselves and each other at the deepest level.</p>
                     <ul class="pricing-features">
-                        <li>Complete Portrait for both partners</li>
+                        <li>Complete report for both partners</li>
                         <li>Couples compatibility analysis</li>
                         <li>Communication style mapping</li>
-                        <li>2-hour couples consultation</li>
-                        <li>Relationship optimization guide</li>
+                        <li>Relationship dynamics insights</li>
+                        <li>Conflict pattern awareness</li>
+                        <li>Shared strengths & growth areas</li>
                     </ul>
-                    <a href="#" class="btn btn-secondary btn-block">Get Couples Discovery</a>
+                    <a href="#" class="btn btn-secondary btn-block">Get Couples Report</a>
                 </div>
             </div>
 
@@ -642,20 +691,19 @@
                 </div>
 
                 <div class="footer-links">
-                    <h4>Reports</h4>
-                    <a href="#personality">Personality Report</a>
-                    <a href="#relationships">Relationships Report</a>
-                    <a href="#vocation">Vocation Report</a>
-                    <a href="#wellness">Wellness Report</a>
+                    <h4>Learn</h4>
+                    <a href="#report">The Report</a>
+                    <a href="#research">The Research</a>
+                    <a href="#how-it-works">How It Works</a>
+                    <a href="#testimonials">Stories</a>
                 </div>
 
                 <div class="footer-links">
                     <h4>Company</h4>
-                    <a href="#science">The Science</a>
-                    <a href="#testimonials">Stories</a>
                     <a href="#faq">FAQ</a>
                     <a href="#">Privacy Policy</a>
                     <a href="#">Terms of Service</a>
+                    <a href="#">Careers</a>
                 </div>
 
                 <div class="footer-links">

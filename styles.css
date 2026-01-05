@@ -383,6 +383,8 @@ img {
     padding: calc(80px + var(--space-4xl)) var(--space-lg) var(--space-4xl);
     position: relative;
     overflow: hidden;
+    max-width: var(--container-max);
+    margin: 0 auto;
 }
 
 .hero-content {
@@ -475,6 +477,62 @@ img {
     font-size: 1.125rem;
 }
 
+/* ===== Heritability Section ===== */
+.heritability {
+    padding: var(--space-4xl) var(--space-lg);
+}
+
+.heritability-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-xl);
+    margin-bottom: var(--space-3xl);
+}
+
+.stat-card {
+    text-align: center;
+    padding: var(--space-2xl);
+    background-color: var(--color-bg-alt);
+    border-radius: var(--radius-lg);
+}
+
+.stat-number {
+    font-family: var(--font-heading);
+    font-size: 3.5rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    line-height: 1;
+    margin-bottom: var(--space-sm);
+}
+
+.stat-label {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-bottom: var(--space-md);
+}
+
+.stat-card p {
+    font-size: 0.9375rem;
+    color: var(--color-text-light);
+    margin-bottom: 0;
+}
+
+.heritability-insight {
+    max-width: var(--container-narrow);
+    margin: 0 auto;
+    text-align: center;
+}
+
+.heritability-insight p {
+    font-size: 1.125rem;
+    color: var(--color-text-light);
+}
+
+.heritability-insight strong {
+    color: var(--color-primary);
+}
+
 /* ===== Problem/Solution Section ===== */
 .problem-solution {
     padding: var(--space-4xl) var(--space-lg);
@@ -541,86 +599,58 @@ img {
     flex-shrink: 0;
 }
 
-/* ===== Reports Section ===== */
-.reports {
+/* ===== Life Areas Section ===== */
+.life-areas {
     padding: var(--space-4xl) var(--space-lg);
     background-color: var(--color-bg-alt);
 }
 
-.reports-grid {
+.life-areas-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: var(--space-xl);
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-lg);
 }
 
-.report-card {
+.life-area-card {
     background-color: var(--color-white);
-    padding: var(--space-2xl);
+    padding: var(--space-xl);
     border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-md);
+    box-shadow: var(--shadow-sm);
     transition: transform var(--transition-base), box-shadow var(--transition-base);
 }
 
-.report-card:hover {
+.life-area-card:hover {
     transform: translateY(-4px);
-    box-shadow: var(--shadow-lg);
+    box-shadow: var(--shadow-md);
 }
 
-.report-icon {
-    width: 48px;
-    height: 48px;
-    margin-bottom: var(--space-lg);
+.life-area-icon {
+    width: 40px;
+    height: 40px;
+    margin-bottom: var(--space-md);
     color: var(--color-primary);
 }
 
-.report-icon svg {
+.life-area-icon svg {
     width: 100%;
     height: 100%;
 }
 
-.report-card h3 {
-    margin-bottom: var(--space-md);
+.life-area-card h3 {
+    font-size: 1.125rem;
+    margin-bottom: var(--space-sm);
 }
 
-.report-card > p {
-    color: var(--color-text-light);
-    margin-bottom: var(--space-lg);
-}
-
-.report-features {
-    margin-bottom: var(--space-xl);
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-sm);
-}
-
-.report-features li {
+.life-area-card p {
     font-size: 0.875rem;
     color: var(--color-text-light);
-    padding-left: var(--space-lg);
-    position: relative;
+    margin-bottom: 0;
+    line-height: 1.5;
 }
 
-.report-features li::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: 0.5em;
-    width: 6px;
-    height: 6px;
-    background-color: var(--color-accent);
-    border-radius: 50%;
-}
-
-.report-actions {
-    display: flex;
-    gap: var(--space-md);
-}
-
-.report-actions .btn {
-    flex: 1;
-    padding: 0.625rem 1rem;
-    font-size: 0.75rem;
+.report-cta {
+    text-align: center;
+    margin-top: var(--space-3xl);
 }
 
 /* ===== How It Works ===== */
@@ -846,6 +876,11 @@ img {
     margin: 0 auto;
 }
 
+.pricing-grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 800px;
+}
+
 .pricing-card {
     background-color: var(--color-white);
     padding: var(--space-2xl);
@@ -1052,8 +1087,12 @@ img {
 
 /* ===== Responsive Design ===== */
 @media (max-width: 1024px) {
-    .reports-grid {
-        grid-template-columns: repeat(2, 1fr);
+    .life-areas-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .heritability-stats {
+        grid-template-columns: repeat(3, 1fr);
     }
 
     .insights-grid {
@@ -1080,9 +1119,10 @@ img {
         height: 200px;
     }
 
-    .pricing-grid {
+    .pricing-grid,
+    .pricing-grid-2 {
         grid-template-columns: 1fr;
-        max-width: 400px;
+        max-width: 450px;
     }
 
     .pricing-card.featured {
@@ -1114,12 +1154,20 @@ img {
         display: none;
     }
 
+    .heritability-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-number {
+        font-size: 2.5rem;
+    }
+
     .problem-solution-grid {
         grid-template-columns: 1fr;
     }
 
-    .reports-grid {
-        grid-template-columns: 1fr;
+    .life-areas-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .step {
@@ -1163,7 +1211,7 @@ img {
         width: 100%;
     }
 
-    .report-actions {
-        flex-direction: column;
+    .life-areas-grid {
+        grid-template-columns: 1fr;
     }
 }
