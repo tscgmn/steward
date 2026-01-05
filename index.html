@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steward | Know Your Genes. Know Yourself.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav">
+            <a href="/" class="logo">Steward</a>
+            <div class="nav-links">
+                <div class="nav-dropdown">
+                    <button class="nav-link dropdown-trigger">Reports <span class="dropdown-arrow">&#9662;</span></button>
+                    <div class="dropdown-menu">
+                        <a href="#personality">Personality Report</a>
+                        <a href="#relationships">Relationships Report</a>
+                        <a href="#vocation">Vocation Report</a>
+                        <a href="#wellness">Wellness Report</a>
+                    </div>
+                </div>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#science" class="nav-link">The Science</a>
+                <a href="#testimonials" class="nav-link">Stories</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+            </div>
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-ghost">Contact</a>
+                <a href="#get-started" class="btn btn-primary">Get Started</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-content">
+            <div class="mobile-menu-section">
+                <h3>Reports</h3>
+                <a href="#personality">Personality Report</a>
+                <a href="#relationships">Relationships Report</a>
+                <a href="#vocation">Vocation Report</a>
+                <a href="#wellness">Wellness Report</a>
+            </div>
+            <div class="mobile-menu-section">
+                <a href="#how-it-works">How It Works</a>
+                <a href="#science">The Science</a>
+                <a href="#testimonials">Stories</a>
+                <a href="#faq">FAQ</a>
+            </div>
+            <div class="mobile-menu-actions">
+                <a href="#contact" class="btn btn-ghost">Contact</a>
+                <a href="#get-started" class="btn btn-primary">Get Started</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="hero-tagline">You're not a problem to solve.</p>
+            <h1 class="hero-title">You're genes to steward.</h1>
+            <p class="hero-description">
+                Discover who God created you to be through your DNA. Our genomic analysis reveals the personality traits,
+                strengths, and tendencies encoded in your 3.2 billion character genetic code&mdash;helping you live with
+                greater self-awareness, purpose, and peace.
+            </p>
+            <div class="hero-actions">
+                <a href="#get-started" class="btn btn-primary btn-lg">Begin Your Discovery</a>
+                <a href="#how-it-works" class="btn btn-ghost btn-lg">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="dna-helix"></div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section class="philosophy" id="philosophy">
+        <div class="container">
+            <div class="philosophy-content">
+                <h2>What if you knew yourself&mdash;truly knew yourself?</h2>
+                <p class="philosophy-lead">
+                    For millennia, humanity has sought the same things: love, joy, peace, patience, kindness,
+                    goodness, gentleness, faithfulness, and self-control.
+                </p>
+                <p>
+                    Yet despite all our technology, wealth, and information, we often feel more disconnected
+                    from ourselves than ever. We've optimized for money and status when what we really needed
+                    was understanding.
+                </p>
+                <p>
+                    The most important journey isn't out there&mdash;it's within. And it begins with knowing
+                    how you were made.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem/Solution Section -->
+    <section class="problem-solution">
+        <div class="container">
+            <div class="problem-solution-grid">
+                <div class="problem-card">
+                    <h3>Traditional Self-Discovery</h3>
+                    <ul>
+                        <li><span class="icon-x">&#10005;</span> Intuition alone is susceptible to bias and influence</li>
+                        <li><span class="icon-x">&#10005;</span> Environment reflects others more than you</li>
+                        <li><span class="icon-x">&#10005;</span> Personality tests are templatized and survey-based</li>
+                        <li><span class="icon-x">&#10005;</span> Trial and error is slow, painful, and can hurt others</li>
+                    </ul>
+                </div>
+                <div class="solution-card">
+                    <h3>Genomic Self-Discovery</h3>
+                    <ul>
+                        <li><span class="icon-check">&#10003;</span> Objective insights from your unique genetic code</li>
+                        <li><span class="icon-check">&#10003;</span> Personalized to your 650,000+ genetic markers</li>
+                        <li><span class="icon-check">&#10003;</span> Reveals hard-coded traits, not just preferences</li>
+                        <li><span class="icon-check">&#10003;</span> Learn in hours what takes decades to discover</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reports Section -->
+    <section class="reports" id="reports">
+        <div class="container">
+            <div class="section-header">
+                <h2>Comprehensive Genomic Reports</h2>
+                <p>Your DNA holds insights across every dimension of who you are.</p>
+            </div>
+
+            <div class="reports-grid">
+                <div class="report-card" id="personality">
+                    <div class="report-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="8" r="4"/>
+                            <path d="M4 20c0-4 4-6 8-6s8 2 8 6"/>
+                        </svg>
+                    </div>
+                    <h3>Personality Report</h3>
+                    <p>
+                        Discover your genetically-influenced personality traits, cognitive style,
+                        emotional tendencies, and behavioral patterns. Understand why you think,
+                        feel, and act the way you do.
+                    </p>
+                    <ul class="report-features">
+                        <li>Cognitive processing style</li>
+                        <li>Stress response patterns</li>
+                        <li>Social orientation</li>
+                        <li>Decision-making tendencies</li>
+                        <li>Environmental sensitivity</li>
+                    </ul>
+                    <div class="report-actions">
+                        <a href="#" class="btn btn-secondary">View Sample</a>
+                        <a href="#get-started" class="btn btn-primary">Get Report</a>
+                    </div>
+                </div>
+
+                <div class="report-card" id="relationships">
+                    <div class="report-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                    </div>
+                    <h3>Relationships Report</h3>
+                    <p>
+                        Understand your attachment style, communication needs, and relationship
+                        patterns encoded in your genes. Build deeper connections by knowing
+                        what you truly need from others.
+                    </p>
+                    <ul class="report-features">
+                        <li>Attachment tendencies</li>
+                        <li>Communication style</li>
+                        <li>Intimacy preferences</li>
+                        <li>Conflict resolution patterns</li>
+                        <li>Social bonding depth</li>
+                    </ul>
+                    <div class="report-actions">
+                        <a href="#" class="btn btn-secondary">View Sample</a>
+                        <a href="#get-started" class="btn btn-primary">Get Report</a>
+                    </div>
+                </div>
+
+                <div class="report-card" id="vocation">
+                    <div class="report-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Vocation Report</h3>
+                    <p>
+                        Discover your optimal work style, motivational drivers, and professional
+                        strengths. Align your career with your genetic design rather than
+                        societal expectations.
+                    </p>
+                    <ul class="report-features">
+                        <li>Optimal work environment</li>
+                        <li>Motivational drivers</li>
+                        <li>Creative vs. analytical orientation</li>
+                        <li>Leadership style</li>
+                        <li>Purpose vs. profit orientation</li>
+                    </ul>
+                    <div class="report-actions">
+                        <a href="#" class="btn btn-secondary">View Sample</a>
+                        <a href="#get-started" class="btn btn-primary">Get Report</a>
+                    </div>
+                </div>
+
+                <div class="report-card" id="wellness">
+                    <div class="report-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                    </div>
+                    <h3>Wellness Report</h3>
+                    <p>
+                        Understand your body's unique needs for nutrition, exercise, sleep,
+                        and stress management. Stop following generic advice and start
+                        honoring your design.
+                    </p>
+                    <ul class="report-features">
+                        <li>Metabolic tendencies</li>
+                        <li>Exercise response type</li>
+                        <li>Sleep architecture</li>
+                        <li>Longevity markers</li>
+                        <li>Nutritional sensitivities</li>
+                    </ul>
+                    <div class="report-actions">
+                        <a href="#" class="btn btn-secondary">View Sample</a>
+                        <a href="#get-started" class="btn btn-primary">Get Report</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>How It Works</h2>
+                <p>From a drop of saliva to a lifetime of insight.</p>
+            </div>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Provide Your DNA</h3>
+                        <p>
+                            Already have data from 23andMe, AncestryDNA, or another provider?
+                            Simply upload your raw genetic file. Don't have one yet?
+                            We'll send you a simple saliva collection kit.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Advanced Analysis</h3>
+                        <p>
+                            Our system analyzes over 650,000 genetic markers, cross-referencing
+                            the latest genomic research to identify traits, tendencies, and
+                            patterns unique to your DNA.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Receive Your Reports</h3>
+                        <p>
+                            Within days, receive comprehensive reports covering your personality,
+                            relationships, vocation, and wellness&mdash;insights that would take
+                            decades to discover through experience alone.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Live With Clarity</h3>
+                        <p>
+                            Armed with deep self-knowledge, make decisions aligned with who you
+                            truly are. Stop trying to be someone else. Start stewarding the
+                            person God created you to be.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insight Examples -->
+    <section class="insights" id="insights">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Kind of Insights You'll Discover</h2>
+                <p>Real examples of what your DNA can reveal about you.</p>
+            </div>
+
+            <div class="insights-grid">
+                <div class="insight-card">
+                    <div class="insight-quote">"You care significantly more about purpose and meaning than making money."</div>
+                    <p class="insight-impact">Stop chasing the wrong goals. Align your career with what actually fulfills you.</p>
+                </div>
+
+                <div class="insight-card">
+                    <div class="insight-quote">"You are highly sensitive to your environment. In good environments, you'll be a top performer. In bad ones, you'll struggle."</div>
+                    <p class="insight-impact">Choose your workplace and relationships with intention, not chance.</p>
+                </div>
+
+                <div class="insight-card">
+                    <div class="insight-quote">"You thrive with fewer, deeper relationships rather than many superficial ones."</div>
+                    <p class="insight-impact">Stop feeling guilty for not being more social. Honor how you're wired.</p>
+                </div>
+
+                <div class="insight-card">
+                    <div class="insight-quote">"You work best through long periods of uninterrupted deep thinking&mdash;research, writing, analysis."</div>
+                    <p class="insight-impact">Structure your work life around your natural cognitive style.</p>
+                </div>
+
+                <div class="insight-card">
+                    <div class="insight-quote">"You have a gene variant associated with being a 'late bloomer'&mdash;but when you bloom, it may be extraordinary."</div>
+                    <p class="insight-impact">Find peace in your timeline. Your best chapters may still be ahead.</p>
+                </div>
+
+                <div class="insight-card">
+                    <div class="insight-quote">"You carry longevity markers&mdash;you're twice as likely to live past 90."</div>
+                    <p class="insight-impact">Think long-term. Invest in relationships and health that will compound over decades.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Stories of Discovery</h2>
+                <p>What happens when people truly know themselves.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>
+                            "I'm 31 years old and considered myself a pretty introspective person.
+                            When I got my report back, I started to cry. A drop of saliva and
+                            a computer knew me better than I knew myself after decades of
+                            self-reflection."
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <span class="author-name">John K.</span>
+                            <span class="author-title">Entrepreneur</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>
+                            "Learning that my limitations are 'hard-coded' brought me such peace.
+                            There's nothing wrong with me&mdash;I was created this way. Now I
+                            focus on stewarding my gifts instead of fixing my 'flaws.'"
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <span class="author-name">Sarah M.</span>
+                            <span class="author-title">Therapist</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>
+                            "My husband and I did the couples analysis together. Understanding
+                            that our differences are genetic&mdash;not character flaws&mdash;has
+                            transformed our marriage. We stopped trying to change each other."
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <span class="author-name">Rachel & David T.</span>
+                            <span class="author-title">Married 12 Years</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Science Section -->
+    <section class="science" id="science">
+        <div class="container">
+            <div class="science-content">
+                <div class="science-text">
+                    <h2>Grounded in Science, Guided by Purpose</h2>
+                    <p>
+                        Your genome contains 3.2 billion characters of genetic code&mdash;a unique
+                        instruction set written before you were born. Modern genomic research has
+                        identified thousands of genetic variants associated with personality traits,
+                        cognitive patterns, and behavioral tendencies.
+                    </p>
+                    <p>
+                        We analyze over 650,000 single nucleotide polymorphisms (SNPs) from your
+                        DNA, cross-referencing peer-reviewed research to generate insights that
+                        are both scientifically grounded and personally meaningful.
+                    </p>
+                    <p>
+                        This isn't about genetic determinism&mdash;it's about genetic awareness.
+                        Your genes are the instrument; how you play it is still your choice.
+                    </p>
+                    <a href="#" class="btn btn-secondary">Read Our Research</a>
+                </div>
+                <div class="science-visual">
+                    <div class="genome-graphic"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases -->
+    <section class="use-cases" id="use-cases">
+        <div class="container">
+            <div class="section-header">
+                <h2>Who Benefits Most</h2>
+                <p>Genomic self-knowledge transforms every stage and role of life.</p>
+            </div>
+
+            <div class="use-cases-grid">
+                <div class="use-case">
+                    <h3>Young Adults</h3>
+                    <p>Choose a college major and career path aligned with your genetic design, not just expectations.</p>
+                </div>
+                <div class="use-case">
+                    <h3>Parents</h3>
+                    <p>Understand your children's unique wiring. Parent the child you have, not the one you imagined.</p>
+                </div>
+                <div class="use-case">
+                    <h3>Couples</h3>
+                    <p>Turn frustrating differences into understood differences. Build on genetic compatibility.</p>
+                </div>
+                <div class="use-case">
+                    <h3>Professionals</h3>
+                    <p>Optimize your environment, work style, and career decisions for your genetic strengths.</p>
+                </div>
+                <div class="use-case">
+                    <h3>Leaders</h3>
+                    <p>Understand your leadership style and build teams that complement your genetic tendencies.</p>
+                </div>
+                <div class="use-case">
+                    <h3>Those Seeking Peace</h3>
+                    <p>Find freedom in knowing your limitations are by design, not defect.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing" id="get-started">
+        <div class="container">
+            <div class="section-header">
+                <h2>Begin Your Discovery</h2>
+                <p>Invest in the most important knowledge you'll ever gain: yourself.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Single Report</h3>
+                        <div class="price">
+                            <span class="price-amount">$149</span>
+                        </div>
+                    </div>
+                    <p class="pricing-description">Deep dive into one dimension of your genetic self.</p>
+                    <ul class="pricing-features">
+                        <li>Choose: Personality, Relationships, Vocation, or Wellness</li>
+                        <li>50+ page comprehensive report</li>
+                        <li>Actionable insights and recommendations</li>
+                        <li>Upload existing DNA data or order kit</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary btn-block">Get Single Report</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Complete Portrait</h3>
+                        <div class="price">
+                            <span class="price-amount">$399</span>
+                        </div>
+                    </div>
+                    <p class="pricing-description">The full picture of who you were created to be.</p>
+                    <ul class="pricing-features">
+                        <li>All four reports: Personality, Relationships, Vocation, Wellness</li>
+                        <li>200+ pages of insights</li>
+                        <li>Integrated analysis across all dimensions</li>
+                        <li>1-hour consultation with a guide</li>
+                        <li>Priority processing</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-block">Get Complete Portrait</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Couples Discovery</h3>
+                        <div class="price">
+                            <span class="price-amount">$699</span>
+                        </div>
+                    </div>
+                    <p class="pricing-description">Understand yourselves and each other at the deepest level.</p>
+                    <ul class="pricing-features">
+                        <li>Complete Portrait for both partners</li>
+                        <li>Couples compatibility analysis</li>
+                        <li>Communication style mapping</li>
+                        <li>2-hour couples consultation</li>
+                        <li>Relationship optimization guide</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary btn-block">Get Couples Discovery</a>
+                </div>
+            </div>
+
+            <div class="pricing-note">
+                <p>Already have DNA data from 23andMe, AncestryDNA, or another provider? Upload it for free&mdash;no new test needed.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>Questions & Answers</h2>
+            </div>
+
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>Is this genetic determinism?</h3>
+                    <p>
+                        No. Your genes influence tendencies, not destinies. Think of your genome
+                        as an instrument&mdash;it has certain capabilities and qualities, but
+                        how you play it is your choice. We're about awareness, not fatalism.
+                    </p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>How accurate are the insights?</h3>
+                    <p>
+                        We're transparent: genomic personality research is an emerging field.
+                        Not every insight will resonate perfectly. But most users find the
+                        reports significantly more accurate and useful than traditional
+                        personality tests&mdash;because the data comes from your unique code,
+                        not your self-reported survey answers.
+                    </p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>What about my data privacy?</h3>
+                    <p>
+                        Your genetic data is never sold or shared. We use bank-level encryption,
+                        and you can request complete deletion at any time. We exist to serve you,
+                        not to monetize your information.
+                    </p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Can I use existing DNA data?</h3>
+                    <p>
+                        Yes! If you've already done a test with 23andMe, AncestryDNA, or similar
+                        services, simply download your raw data file and upload it to us.
+                        No new test required.
+                    </p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>What's the faith perspective here?</h3>
+                    <p>
+                        We believe God knit together your genome in your mother's womb with
+                        intention. Understanding your DNA is understanding His design for you.
+                        This isn't about changing God's creation&mdash;it's about knowing it
+                        and stewarding it well.
+                    </p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>How is this different from 23andMe or AncestryDNA?</h3>
+                    <p>
+                        Those services focus on ancestry and health risks. We focus on who you
+                        are&mdash;your personality, relationships, vocation, and the deeper
+                        questions of identity and purpose. Same data, completely different lens.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Know thyself. Steward well.</h2>
+                <p>
+                    The world needs who God created you to be. Stop trying to become someone
+                    else. Discover the unique person encoded in your DNA&mdash;and live
+                    accordingly.
+                </p>
+                <a href="#get-started" class="btn btn-primary btn-lg">Begin Your Discovery</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="logo">Steward</a>
+                    <p>Know your genes. Know yourself.</p>
+                    <p class="footer-tagline">You're not a problem to solve.<br>You're genes to steward.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Reports</h4>
+                    <a href="#personality">Personality Report</a>
+                    <a href="#relationships">Relationships Report</a>
+                    <a href="#vocation">Vocation Report</a>
+                    <a href="#wellness">Wellness Report</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="#science">The Science</a>
+                    <a href="#testimonials">Stories</a>
+                    <a href="#faq">FAQ</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Connect</h4>
+                    <a href="mailto:hello@stewardgenomics.com">hello@stewardgenomics.com</a>
+                    <a href="#">Book a Call</a>
+                    <a href="#">Newsletter</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Steward Genomics. All rights reserved.</p>
+                <p class="footer-verse">"For you created my inmost being; you knit me together in my mother's womb." &mdash; Psalm 139:13</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
